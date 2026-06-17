@@ -1,0 +1,16 @@
+customer_id,name,age,income,gender,location,segment,join_date
+C-1001,Alice Smith,29,120000,Female,New York,Premium,2025-01-15
+C-1002,Bob Johnson,45,45000,Male,Chicago,Standard,2025-02-10
+C-1003,Charlie Brown,34,95000,Male,San Francisco,Premium,2025-01-22
+C-1004,David Wilson,55,150000,Male,Los Angeles,Premium,2024-11-05
+C-1005,Eva Davis,22,35000,Female,Miami,Standard,2025-03-01
+C-1006,Frank Miller,38,62000,Male,Chicago,Standard,2025-02-18
+C-1007,Grace Wilson,41,180000,Female,San Francisco,Premium,2024-12-12
+C-1008,Henry Taylor,27,85000,Male,Seattle,Premium,2025-01-08
+C-1009,Ivy Thomas,31,52000,Female,Boston,Standard,2025-02-25
+C-1010,Jack White,48,220000,Male,New York,Premium,2024-10-14
+C-1011,Karen Black,25,38000,Female,Austin,Standard,2025-03-12
+C-1012,Leo Green,62,75000,Male,Denver,Standard,2025-01-30
+C-1013,Mia Adams,33,135000,Female,Seattle,Premium,2024-12-05
+C-1014,Nathan Clark,50,48000,Male,Atlanta,Standard,2025-02-14
+C-1015,Olivia Martinez,28,160000,Female,Los Angeles,Premium,2024-11-20

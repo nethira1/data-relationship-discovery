@@ -1,0 +1,98 @@
+version: "3.8"
+
+services:
+  # Database Metadata Layer
+  postgres:
+    image: postgres:15-alpine
+    container_name: data_copilot_postgres
+    restart: always
+    environment:
+      POSTGRES_DB: metadata
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: supersecurepassword
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  # Vector Embedding Search Layer
+  qdrant:
+    image: qdrant/qdrant:v1.3.0
+    container_name: data_copilot_qdrant
+    restart: always
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  # Enterprise Knowledge Graph Layer
+  neo4j:
+    image: neo4j:5.9-community
+    container_name: data_copilot_neo4j
+    restart: always
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    environment:
+      - NEO4J_AUTH=neo4j/supersecuregraphpassword
+    volumes:
+      - neo4j_data:/data
+
+  # Queue & Cache Layer
+  redis:
+    image: redis:7-alpine
+    container_name: data_copilot_redis
+    restart: always
+    ports:
+      - "6379:6379"
+
+  # API Gateway Core Layer
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: data_copilot_backend
+    restart: always
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    depends_on:
+      - postgres
+      - qdrant
+      - neo4j
+      - redis
+
+  # Background Workers Layer
+  worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: data_copilot_worker
+    restart: always
+    command: celery -A app.worker.celery_app worker --loglevel=info
+    env_file:
+      - .env
+    depends_on:
+      - redis
+      - postgres
+      - qdrant
+      - neo4j
+
+  # Linear/Vercel Aesthetic Frontend Layer
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: data_copilot_frontend
+    restart: always
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
+  qdrant_data:
+  neo4j_data:

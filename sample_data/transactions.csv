@@ -1,0 +1,16 @@
+transaction_id,customer_id,items,amount,timestamp,payment_method
+T-2001,C-1001,"iPhone 15,Fast Charger,Leather Case",1150.00,2025-01-20T14:30:00Z,Credit Card
+T-2002,C-1002,"Android Phone,Screen Protector",350.00,2025-02-12T10:15:00Z,Debit Card
+T-2003,C-1003,"MacBook Pro,USB-C Hub",2100.00,2025-01-25T09:45:00Z,Credit Card
+T-2004,C-1004,"Tesla Accessory,Wall Charger",650.00,2024-11-10T16:20:00Z,Credit Card
+T-2005,C-1005,"Android Phone,Earbuds",220.00,2025-03-05T11:00:00Z,Paypal
+T-2006,C-1006,"Android Phone,Screen Protector",340.00,2025-02-20T15:10:00Z,Debit Card
+T-2007,C-1007,"iPhone 15,Fast Charger,Leather Case",1150.00,2024-12-15T18:00:00Z,Credit Card
+T-2008,C-1008,"iPhone 15,Leather Case",1050.00,2025-01-10T12:30:00Z,Credit Card
+T-2009,C-1009,"Android Phone,Earbuds",240.00,2025-02-28T14:15:00Z,Paypal
+T-2010,C-1010,"Tesla Accessory,Wall Charger",680.00,2024-10-18T10:00:00Z,Credit Card
+T-2011,C-1011,"Android Phone,Screen Protector",350.00,2025-03-15T09:30:00Z,Debit Card
+T-2012,C-1012,"Android Phone,Earbuds",260.00,2025-02-05T16:45:00Z,Credit Card
+T-2013,C-1013,"MacBook Pro,USB-C Hub,Leather Case",2220.00,2024-12-10T11:20:00Z,Credit Card
+T-2014,C-1014,"Android Phone,Screen Protector",330.00,2025-02-18T13:40:00Z,Debit Card
+T-2015,C-1015,"iPhone 15,Fast Charger,Leather Case",1150.00,2024-11-25T17:15:00Z,Credit Card

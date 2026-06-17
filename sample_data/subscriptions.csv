@@ -1,0 +1,16 @@
+subscription_id,customer_id,tier,monthly_cost,status,churned,auto_renew
+S-3001,C-1001,Premium,29.99,Active,0,1
+S-3002,C-1002,Basic,9.99,Cancelled,1,0
+S-3003,C-1003,Premium,29.99,Active,0,1
+S-3004,C-1004,Premium,29.99,Active,0,1
+S-3005,C-1005,Basic,9.99,Cancelled,1,0
+S-3006,C-1006,Basic,9.99,Active,0,1
+S-3007,C-1007,Premium,29.99,Active,0,1
+S-3008,C-1008,Premium,29.99,Cancelled,1,0
+S-3009,C-1009,Basic,9.99,Active,0,1
+S-3010,C-1010,Premium,29.99,Active,0,1
+S-3011,C-1011,Basic,9.99,Active,0,1
+S-3012,C-1012,Basic,9.99,Cancelled,1,0
+S-3013,C-1013,Premium,29.99,Active,0,1
+S-3014,C-1014,Basic,9.99,Active,0,1
+S-3015,C-1015,Premium,29.99,Active,0,0
